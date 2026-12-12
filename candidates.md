@@ -35,3 +35,13 @@ Finalists: 19 (complete main, cheap thighs, crisp-skin trick is exact and
 visible), 1 (complete, glossy emulsion), 2 (side dish, less of a meal).
 Winner: 19 — a main course beats a side on "cook it tonight", and undisturbed
 crisp skin + foaming lemon-butter baste is the most specific trick of the three.
+
+## v2 upgrade (round 2 drop 32/2760 -> 156/4073)
+Board neighbours were all chicken/miso/brown-butter cluster, so v2
+changed concept. 25 fresh candidates drafted (copywriter), sliced
+gate vs v1 (eval-frameworks): fondant potatoes win exactness (3cm
+coins, lid low 15 min), ordinariness (potatoes/butter/garlic) and
+fine-dining result (named fondant technique), lose no slice.
+Final line (160 chars): "800g potatoes, 60g butter, 3 garlic cloves:
+3cm coins, sear flat sides deep-gold, lid low 15 min, baste garlic
+butter—crisp faces, creamy centres, fondant-rich."
